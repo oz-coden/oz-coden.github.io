@@ -3,10 +3,10 @@ import {pathToFileURL} from 'node:url'
 import {resolve} from 'node:path'
 import assert from 'node:assert/strict'
 
-const ui=resolve(process.argv[2]||'../tools.oz-coden.com/shared/ui')
+const ui=resolve(process.argv[2]||'../oz-coden.com/shared/ui')
 const {header,footer,row,iconLink}=await import(pathToFileURL(resolve(ui,'site.mjs')))
 assert.equal(readFileSync('CNAME','utf8').trim(),'github.oz-coden.com')
-for (const name of ['ui.css','ui.js','LICENSE']) copyFileSync(resolve(ui,name),'assets/'+name)
+for (const name of ['ui.css','ui.js']) copyFileSync(resolve(ui,name),'assets/'+name)
 const github='https://github.com/oz-coden'
 const projects=[
   ['ガイド','Simpludify','TypeScriptで2Dゲームを作るためのガイドとサンプル。','/Simpludify/','blue'],
