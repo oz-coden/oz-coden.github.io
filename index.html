@@ -1,226 +1,92 @@
-<!DOCTYPE html>
-<html lang="ja">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>oz-coden's Tools & Repositories Hub</title>
-    <script>
-        (function () {
-            var theme = localStorage.getItem('oz_tools_theme') || 'light';
-            document.documentElement.setAttribute('data-theme', theme);
-        })();
-    </script>
-    <link rel="stylesheet" href="common.css">
-    <link rel="stylesheet" href="style.css">
-    <script src="common.js" defer></script>
-    <!--script src="script.js" defer></script-->
-
-</head>
-
-<body>
-    <header style="position: relative; width: 90%; max-width: 1000px;">
-        <button class="theme-toggle-btn" aria-label="テーマ切り替え">🌙</button>
-        <h1>oz-coden's Tools & Repositories</h1>
-        <p>公開中のツール・リポジトリ一覧</p>
-    </header>
-
-    <nav class="card-container">
-        <div class="card-group">
-            <a href="https://oz-coden.github.io/about.html" class="card-main">
-                <h2>About Me</h2>
-                <p>少し書きたいことについて書きました。簡素な自己紹介としてでもあります。</p>
-            </a>
-
-        </div>
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>公開資料とデモ | oz-coden</title>
+<meta name="description" content="プロジェクトの使い方を調べたり、ブラウザでゲームを試したりできます。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2028%2028%22%20fill%3D%22none%22%20stroke-width%3D%223%22%3E%3Cstyle%3Esvg%7Bcolor%3A%23191c21%3B--blue%3A%23235fbd%7D%40media(prefers-color-scheme%3Adark)%7Bsvg%7Bcolor%3A%23eff1f3%3B--blue%3A%238fbaff%7D%7D%3C%2Fstyle%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2214%22%20r%3D%228%22%20stroke%3D%22currentColor%22%2F%3E%3Cpath%20d%3D%22M15%206h11L14%2022h12%22%20stroke%3D%22var(--blue)%22%2F%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="/assets/ui.css">
+<script src="/assets/ui.js"></script>
+</head><body>
+<header class="ui-header">
+    <a class="ui-brand" href="https://oz-coden.com/" aria-label="oz-coden">
+      <svg aria-hidden="true" viewBox="0 0 28 28" width="28" height="28" fill="none" stroke-width="3">
+        <circle cx="10" cy="14" r="8" stroke="currentColor"/><path d="M15 6h11L14 22h12" stroke="var(--blue)"/>
+      </svg><span>oz-coden</span>
+    </a>
+    <nav class="ui-nav" aria-label="共通ナビゲーション">
+      <a href="https://tools.oz-coden.com/">ツール一覧</a>
+      <a href="https://link.oz-coden.com/">リンク集</a>
+      <a href="https://github.com/oz-coden" target="_blank" rel="noopener noreferrer" aria-label="GitHub プロフィール">GitHub</a>
+      <label class="ui-theme" hidden>
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" fill="none"/><path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor"/></svg>
+        <select data-oz-theme aria-label="表示テーマ"><option value="auto">端末に合わせる</option><option value="light">ライト</option><option value="dark">ダーク</option></select>
+      </label>
     </nav>
+  </header>
+<main class="ui-main ui-directory">
+<div class="ui-heading"><p class="ui-eyebrow">GitHub Pages</p>
+<h1>公開資料とデモ<span>.</span></h1><p class="ui-description">プロジェクトの使い方を調べたり、ブラウザでゲームを試したりできます。</p></div>
+<div class="ui-list"><div class="ui-entry">
+    <a href="/Simpludify/" class="ui-item tool-card" data-color="blue">
+      <span class="ui-eyebrow">ガイド</span>
+      <h2>Simpludify</h2><p>TypeScriptで2Dゲームを作るためのガイドとサンプル。</p>
+      <span class="ui-arrow" aria-hidden="true">→</span>
+    </a>
     
-    <main class="card-container">
-        <div class="card-group">
-            <a href="https://tools.oz-coden.com/webpage-ide/" class="card-main">
-                <h2>Online Webpage IDE</h2>
-                <p>ブラウザ上で完結するWebpageのための開発環境。学習者向けに、環境構築等不要でHTML, CSS, JSの3つの最小限のファイルを編集可能で、即座に変更をプレビュー可能。</p>
-            </a>
-            <a href="https://github.com/oz-coden/tools.oz-coden.com/tree/main/tools/webpage-ide" class="card-github">
-                GitHub Repository ➔
-            </a>
-        </div>
-
-        <div class="card-group">
-            <a href="https://tools.oz-coden.com/nexus-search/" class="card-main">
-                <h2>Nexus Search</h2>
-                <p>検索をメインに。簡易的な検索から、詳細な検索まで対応。検索エンジンの設定も可能。ブックマークを登録できる。</p>
-            </a>
-            <a href="https://github.com/oz-coden/tools.oz-coden.com/tree/main/tools/nexus-search" class="card-github">
-                GitHub Repository ➔
-            </a>
-        </div>
-
-        <div class="card-group">
-            <a href="https://tools.oz-coden.com/text-analyzer/" class="card-main">
-                <h2>文字数カウント</h2>
-                <p>簡易的な文字数カウントとして使用することが可能。推定読了時間や、原稿用紙にすると何枚分か、段落や行数はいくつかなどを計測可能。</p>
-            </a>
-            <a href="https://github.com/oz-coden/tools.oz-coden.com/tree/main/tools/text-analyzer" class="card-github">
-                GitHub Repository ➔
-            </a>
-        </div>
-
-        <div class="card-group">
-            <a href="https://tools.oz-coden.com/dummy-text-generator/" class="card-main">
-                <h2>ダミーテキストジェネレーター</h2>
-                <p>一部の有名な著作権切れの文章などをベースに、仮の文章として使うための文章を出力。</p>
-            </a>
-            <a href="https://github.com/oz-coden/tools.oz-coden.com/tree/main/tools/dummy-text-generator" class="card-github">
-                GitHub Repository ➔
-            </a>
-        </div>
-
-        <div class="card-group">
-            <a href="https://tools.oz-coden.com/json-visualizer/" class="card-main">
-                <h2>JSON構造可視化</h2>
-                <p>JavaScript向け。JSONの構造を扱うとき、どの要素がどの配列に対応するか確認可能。ファイルのドラッグアンドドロップによる入力にも対応。</p>
-            </a>
-            <a href="https://github.com/oz-coden/tools.oz-coden.com/tree/main/tools/json-visualizer" class="card-github">
-                GitHub Repository ➔
-            </a>
-        </div>
-
-        <div class="card-group">
-            <a href="https://tools.oz-coden.com/random-re-visualizer/" class="card-main">
-                <h2>Random RE Visualizer</h2>
-                <p>入力した正規表現に当てはまる条件の文字列をランダムに生成。正規表現クイックガイド付き。正規表現を学習する人向け。</p>
-            </a>
-            <a href="https://github.com/oz-coden/tools.oz-coden.com/tree/main/tools/random-re-visualizer" class="card-github">
-                GitHub Repository ➔
-            </a>
-        </div>
-
-        <div class="card-group">
-            <a href="https://github.com/oz-coden/send-weather-info-to-discord" class="card-main">
-                <h2>天気予報通知スクリプト</h2>
-                <p>Discord向けに、WebhookとWeather APIを使用して今日の天気情報を教えてくれるスクリプト。Google Apps Script上で、トリガーを設定すると簡単に利用可能。</p>
-            </a>
-            <a href="https://github.com/oz-coden/send-weather-info-to-discord" class="card-github">
-                GitHub Repository ➔
-            </a>
-        </div>
-
-        <div class="card-group">
-            <a href="https://github.com/oz-coden/splatoon-3-weapon-random-selector-for-discord.js-bot" class="card-main">
-                <h2>Splatoon 3ブキランダム抽選Bot</h2>
-                <p>Discord.jsで動作するDiscordのBot。Splatoon 3　Ver. 11.2.0対応で、すべてのブキの中からランダムに抽選可能。モードを選んで抽選することも可能。</p>
-            </a>
-            <a href="https://github.com/oz-coden/splatoon-3-weapon-random-selector-for-discord.js-bot" class="card-github">
-                GitHub Repository ➔
-            </a>
-        </div>
-        
-        <div class="card-group">
-            <a href="https://github.com/oz-coden/auto-message-reference-for-discord.js-bot" class="card-main">
-                <h2>自動メッセージ参照Bot</h2>
-                <p>Discord.jsで動作するDiscordのBot。Discordのメッセージを参照するURLが送信されたとき、それを検知して自動的に引用して展開。権限に対して厳密に展開。</p>
-            </a>
-            <a href="https://github.com/oz-coden/auto-message-reference-for-discord.js-bot" class="card-github">
-                GitHub Repository ➔
-            </a>
-        </div>
-        
-        <div class="card-group">
-            <a href="https://github.com/oz-coden/TimeScheduler-for-minecraft-paper/releases" class="card-main">
-                <h2>TimeScheduler for Minecraft Paper</h2>
-                <p>Minecraft 1.20以降のPaperサーバー向けプラグイン。1時間置きに現在の現実時間を通知可能。また、コマンドを使用すると個別のリマインダーを設定することが可能。</p>
-            </a>
-            <a href="https://github.com/oz-coden/TimeScheduler-for-minecraft-paper" class="card-github">
-                GitHub Repository ➔
-            </a>
-        </div>
-
-        <div class="card-group">
-            <a href="https://github.com/oz-coden/japanese-localization-for-mekanism-weapons-v1.20.1/releases"
-                class="card-main">
-                <h2>Mekanism: Weapons用日本語化リソースパック</h2>
-                <p>Mekanism: Weaponsが最新のForge 1.20.1向けバージョンだと日本語化に対応していないため、その日本語化を実施するための非公式的なリソースパック。</p>
-            </a>
-            <a href="https://github.com/oz-coden/japanese-localization-for-mekanism-weapons-v1.20.1" class="card-github">
-                GitHub Repository ➔
-            </a>
-        </div>
-        
-        <div class="card-group">
-            <a href="https://github.com/oz-coden/japanese-localization-for-barbeques-delight-v1.20.1/releases"
-                class="card-main">
-                <h2>Barbeque's Delight用日本語化リソースパック</h2>
-                <p>Barbeque's Delightが最新のForge 1.20.1向けバージョンだと日本語化に対応していないため、その日本語化を実施するための非公式的なリソースパック。</p>
-            </a>
-            <a href="https://github.com/oz-coden/japanese-localization-for-barbeques-delight-v1.20.1" class="card-github">
-                GitHub Repository ➔
-            </a>
-        </div>
-        
-        <div class="card-group">
-            <a href="https://github.com/oz-coden/japanese-localization-for-pams-harvestcraft-2-v1.20.1/releases"
-                class="card-main">
-                <h2>Pam's HarvestCraft 2用日本語化リソースパック</h2>
-                <p>Pam's HarvestCraft 2が最新のForge 1.20.1向けバージョンだと日本語化に対応していないため、その日本語化を実施するための非公式的なリソースパック。</p>
-            </a>
-            <a href="https://github.com/oz-coden/japanese-localization-for-pams-harvestcraft-2-v1.20.1" class="card-github">
-                GitHub Repository ➔
-            </a>
-        </div>
-        
-        <div class="card-group">
-            <a href="https://github.com/oz-coden/japanese-localization-for-elixirs-v1.20.1/releases"
-                class="card-main">
-                <h2>Elixirs用日本語化リソースパック</h2>
-                <p>Elixirsが最新のForge 1.20.1向けバージョンだと日本語化に対応していないため、その日本語化を実施するための非公式的なリソースパック。</p>
-            </a>
-            <a href="https://github.com/oz-coden/japanese-localization-for-elixirs-v1.20.1" class="card-github">
-                GitHub Repository ➔
-            </a>
-        </div>
-
-        <div class="card-group">
-            <a href="https://github.com/oz-coden/japanese-localization-for-improvable-skills-3-v1.20.1/releases"
-                class="card-main">
-                <h2>Improvable Skills 3用日本語化リソースパック</h2>
-                <p>Improvable Skills 3が最新のForge 1.20.1向けバージョンだと日本語化に対応していないため、その日本語化を実施するための非公式的なリソースパック。</p>
-            </a>
-            <a href="https://github.com/oz-coden/japanese-localization-for-improvable-skills-3-v1.20.1" class="card-github">
-                GitHub Repository ➔
-            </a>
-        </div>
-
-        <div class="card-group">
-            <a href="https://github.com/oz-coden/japanese-localization-for-project-mmo-v1.20.1/releases"
-                class="card-main">
-                <h2>Project MMO用日本語化リソースパック</h2>
-                <p>Project MMOが(おそらく)最新のForge 1.20.1向けバージョンだと日本語化に対応していないため、その日本語化を実施するための非公式的なリソースパック。</p>
-            </a>
-            <a href="https://github.com/oz-coden/japanese-localization-for-project-mmo-v1.20.1" class="card-github">
-                GitHub Repository ➔
-            </a>
-        </div>
-<!--
-        <div class="card-group">
-            <a href="https://github.com/oz-coden/ku-syllabus-json-parser" class="card-main">
-                <h2>KUシラバスJSONパーサー</h2>
-                <p>シラバスの情報を取得して、JSON形式に変換して提供できるようにするための実験的なプロジェクト。</p>
-            </a>
-            <a href="https://github.com/oz-coden/ku-syllabus-json-parser" class="card-github">
-                GitHub Repository ➔
-            </a>
-        </div>
--->
-    </main>
-
-    <footer>
-        <p>&copy; <span id="year">2026</span> oz-coden. All Rights Reserved.</p>
-    </footer>
-
-</body>
-
-</html>
-</body>
-
-</html>
+  </div>
+<div class="ui-entry">
+    <a href="/Hagent/" class="ui-item tool-card" data-color="blue">
+      <span class="ui-eyebrow">開発資料</span>
+      <h2>Hagent</h2><p>AIエージェントを組み立てるパッケージの対応バージョンを確認。</p>
+      <span class="ui-arrow" aria-hidden="true">→</span>
+    </a>
+    
+  </div>
+<div class="ui-entry">
+    <a href="/carp-language-documents-for-japanese/" class="ui-item tool-card" data-color="violet">
+      <span class="ui-eyebrow">日本語訳</span>
+      <h2>Carp</h2><p>プログラミング言語Carpのドキュメントを日本語で読む。</p>
+      <span class="ui-arrow" aria-hidden="true">→</span>
+    </a>
+    
+  </div>
+<div class="ui-entry">
+    <a href="/Run-To-Exit/" class="ui-item tool-card" data-color="green">
+      <span class="ui-eyebrow">ゲーム</span>
+      <h2>Run To Exit</h2><p>二人分の動きを組み立てて、パズルの出口を目指す。</p>
+      <span class="ui-arrow" aria-hidden="true">→</span>
+    </a>
+    
+  </div>
+<div class="ui-entry">
+    <a href="/Straidhold/" class="ui-item tool-card" data-color="green">
+      <span class="ui-eyebrow">ゲーム</span>
+      <h2>Straidhold</h2><p>味方AIと拠点を奪い合う、見下ろし型の5対5アクション。</p>
+      <span class="ui-arrow" aria-hidden="true">→</span>
+    </a>
+    
+  </div>
+<div class="ui-entry">
+    <a href="https://tools.oz-coden.com/" class="ui-item tool-card" data-color="orange">
+      <span class="ui-eyebrow">ツール</span>
+      <h2>Webツール一覧</h2><p>文章の編集、データ変換、コードのプレビューなど。</p>
+      <span class="ui-arrow" aria-hidden="true">→</span>
+    </a>
+    
+  </div>
+<div class="ui-entry">
+    <a href="https://github.com/oz-coden?tab=repositories" class="ui-item tool-card" data-color="blue">
+      <span class="ui-eyebrow">ソース</span>
+      <h2>GitHub</h2><p>公開リポジトリや開発中のコードを見る。</p>
+      <span class="ui-arrow" aria-hidden="true">→</span>
+    </a>
+    
+  </div></div>
+<p class="ui-note"><a href="/about.html">作者について</a></p>
+</main>
+<footer class="ui-site-footer"><span>© oz-coden</span>
+    
+    <a href="https://tools.oz-coden.com/errors/">ゲームと小ネタ</a>
+  </footer>
+</body></html>
