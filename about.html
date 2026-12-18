@@ -9,20 +9,33 @@
 <script src="/assets/ui.js"></script>
 </head><body>
 <header class="ui-header">
-    <a class="ui-brand" href="https://oz-coden.com/" aria-label="oz-coden トップへ" title="oz-coden トップへ">
-      <svg aria-hidden="true" viewBox="0 0 28 28" width="28" height="28" fill="none" stroke-width="3">
-        <circle cx="10" cy="14" r="8" stroke="currentColor"/><path d="M15 6h11L14 22h12" stroke="var(--blue)"/>
-      </svg><span>oz-coden</span>
+    <a class="ui-brand" href="https://oz-coden.com/" aria-label="oz-coden">
+      <svg aria-hidden="true" viewBox="0 0 28 28" width="28" height="28" fill="none" stroke-width="3"><circle cx="10" cy="14" r="8" stroke="currentColor"/><path d="M15 6h11L14 22h12" stroke="var(--blue)"/></svg><span>oz-coden</span>
     </a>
     <nav class="ui-nav" aria-label="共通ナビゲーション">
-      <a href="https://tools.oz-coden.com/">ツール一覧</a>
-      <a href="https://link.oz-coden.com/">リンク集</a>
-      <a href="https://play.oz-coden.com/">Play</a>
-      <a href="https://github.com/oz-coden" target="_blank" rel="noopener noreferrer" aria-label="GitHub プロフィール">GitHub</a>
+      <div class="oz-sections">
+      <div class="oz-group"><a href="https://oz-coden.com/">Home</a>
+      <details><summary aria-label="Home のメニュー"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></summary>
+      <div class="oz-drop"><a href="https://oz-coden.com/projects/">作品</a><a href="https://oz-coden.com/research/">研究</a><a href="https://oz-coden.com/blog/">ブログ</a><a href="https://oz-coden.com/learn/">学ぶ</a><a href="https://oz-coden.com/about/">自己紹介</a><a href="https://oz-coden.com/contact/">連絡先</a><a href="https://github.oz-coden.com/">GitHub Pages</a><a href="https://share.oz-coden.com/">Share</a></div></details></div>
+      <div class="oz-group"><a href="https://tools.oz-coden.com/">Tools</a>
+      <details><summary aria-label="Tools のメニュー"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></summary>
+      <div class="oz-drop"><a href="https://tools.oz-coden.com/webpage-ide/">Web IDE</a><a href="https://tools.oz-coden.com/markdown-editor/">Markdown Editor</a><a href="https://tools.oz-coden.com/json-visualizer/">JSON Path Visualizer</a><a href="https://tools.oz-coden.com/text-analyzer/">文字数カウント</a><a href="https://tools.oz-coden.com/2d-code-generator/">二次元コード</a><a href="https://tools.oz-coden.com/">ツール一覧</a></div></details></div>
+      <div class="oz-group"><a href="https://play.oz-coden.com/">Play</a>
+      <details><summary aria-label="Play のメニュー"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></summary>
+      <div class="oz-drop"><a href="https://play.oz-coden.com/errors/">エラー図鑑</a><a href="https://play.oz-coden.com/awards/">実績と称号</a><a href="https://play.oz-coden.com/errors/418/">418 · I'm not a teapot</a><a href="https://play.oz-coden.com/errors/483/">483 · I'm not a freezer</a></div></details></div>
+      <div class="oz-group"><a href="https://link.oz-coden.com/">Link</a>
+      <details><summary aria-label="Link のメニュー"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></summary>
+      <div class="oz-drop"><a href="https://link.oz-coden.com/x">X</a><a href="https://link.oz-coden.com/atcoder">AtCoder</a><a href="https://link.oz-coden.com/atcoder/template">AtCoder Templates</a><a href="https://link.oz-coden.com/github">GitHub ↗</a></div></details></div>
+      </div>
+      <div class="oz-actions">
+      <a class="oz-source" href="https://github.com/oz-coden" target="_blank" rel="noopener noreferrer" aria-label="GitHub でソースコードを開く">GitHub</a>
+      <a class="oz-icon oz-find" href="https://oz-coden.com/search/" aria-label="サイト横断検索" title="サイト横断検索"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>検索</span></a>
+<button type="button" hidden class="oz-icon" data-page-copy aria-label="ページのURLをコピー" title="ページのURLをコピー"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1"/></svg></button><span class="oz-message" aria-live="polite"></span>
+
       <label class="ui-theme" hidden>
         <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" fill="none"/><path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor"/></svg>
         <select data-oz-theme aria-label="表示テーマ"><option value="auto">端末に合わせる</option><option value="light">ライト</option><option value="dark">ダーク</option></select>
-      </label>
+      </label></div>
     </nav>
   </header>
 <main class="ui-main ui-directory">
