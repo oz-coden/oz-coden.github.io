@@ -28,7 +28,7 @@ ${iconLink}
 <link rel="stylesheet" href="/assets/ui.css">
 <script src="/assets/ui.js"></script>
 </head><body>
-${header({site:'home',source:github,home:'https://oz-coden.com/'})}
+${header({site:'github',source:github,home:'https://oz-coden.com/'})}
 <main class="ui-main ui-directory">
 <div class="ui-heading"><p class="ui-eyebrow">GitHub Pages</p>
 <h1>${title}<span>.</span></h1><p class="ui-description">${description}</p></div>
