@@ -4,9 +4,10 @@ import {resolve} from 'node:path'
 import assert from 'node:assert/strict'
 
 const ui=resolve(process.argv[2]||'../oz-coden.com/shared/ui')
-const {header,mainTarget,footer,row,iconLink}=await import(pathToFileURL(resolve(ui,'site.mjs')))
+const {header,mainTarget,footer,row,iconLink,directoryTags}=await import(pathToFileURL(resolve(ui,'site.mjs')))
 assert.equal(readFileSync('CNAME','utf8').trim(),'github.oz-coden.com')
 for (const name of ['ui.css','ui.js']) copyFileSync(resolve(ui,name),'assets/'+name)
+const pages=JSON.parse(readFileSync(resolve(ui,'github-pages.json'),'utf8'))
 const github='https://github.com/oz-coden'
 const projects=[
   ['ガイド','Simpludify','TypeScriptで2Dゲームを作るためのガイドとサンプル。','/Simpludify/','blue'],
@@ -17,13 +18,16 @@ const projects=[
   ['ツール','Webツール一覧','文章の編集、データ変換、コードのプレビューなど。','https://tools.oz-coden.com/','orange'],
   ['ソース','GitHub','公開リポジトリや開発中のコードを見る。',github+'?tab=repositories','blue']
 ]
-function page(path,title,description,items,more){
+function page(route,items,more){
+ const {title,description}=pages[route]
+ const path=route==='/'?'index.html':route.slice(1)
  const html=`<!doctype html>
 <html lang="ja"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${title} | oz-coden</title>
 <meta name="description" content="${description}">
+${directoryTags('github',route,title,description)}
 ${iconLink}
 <link rel="stylesheet" href="/assets/ui.css">
 <script src="/assets/ui.js"></script>
@@ -41,8 +45,8 @@ ${footer('github')}
  assert.equal(new Set(items.map(item=>item[3])).size,items.length)
  writeFileSync(path,html)
 }
-page('index.html','公開資料とデモ','プロジェクトの使い方を調べたり、ブラウザでゲームを試したりできます。',projects,'<a href="/about.html">作者について</a>')
-page('about.html','oz-coden','ゲームを作るための道具や、発表を支えるソフトウェアを開発しています。整数の性質をプログラムで調べるのも好きです。',[
+page('/',projects,'<a href="/about.html">作者について</a>')
+page('/about.html',[
   ['プロフィール','GitHub','開発しているものと、関心のある技術。',github,'blue'],
   ['連絡先','リンク集','XやGitHubなど、活動している場所の一覧。','https://link.oz-coden.com/','green']
 ],'<a href="/">公開資料とデモに戻る</a>')
