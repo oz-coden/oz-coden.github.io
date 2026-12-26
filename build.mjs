@@ -4,7 +4,7 @@ import {resolve} from 'node:path'
 import assert from 'node:assert/strict'
 
 const ui=resolve(process.argv[2]||'../oz-coden.com/shared/ui')
-const {header,footer,row,iconLink}=await import(pathToFileURL(resolve(ui,'site.mjs')))
+const {header,mainTarget,footer,row,iconLink}=await import(pathToFileURL(resolve(ui,'site.mjs')))
 assert.equal(readFileSync('CNAME','utf8').trim(),'github.oz-coden.com')
 for (const name of ['ui.css','ui.js']) copyFileSync(resolve(ui,name),'assets/'+name)
 const github='https://github.com/oz-coden'
@@ -29,7 +29,7 @@ ${iconLink}
 <script src="/assets/ui.js"></script>
 </head><body>
 ${header({site:'github',source:github,home:'https://oz-coden.com/'})}
-<main class="ui-main ui-directory">
+<main ${mainTarget} class="ui-main ui-directory">
 <div class="ui-heading"><p class="ui-eyebrow">GitHub Pages</p>
 <h1>${title}<span>.</span></h1><p class="ui-description">${description}</p></div>
 <div class="ui-list">${items.map(([group,title,description,href,color])=>row({group,title,description,href,color})).join('\n')}</div>
