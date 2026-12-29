@@ -23,6 +23,12 @@ GitHub Pages で配信する資料とデモの入口です。プロジェクト�
 
 生成された HTML と `assets/` の差分、[CNAME](CNAME) の値を確認します。公開後は [入口](https://github.oz-coden.com/) と [作者紹介](https://github.oz-coden.com/about.html) の両方からリンクをたどります。
 
+## Carp 日本語版の旧 URL
+
+[Carp 日本語ドキュメント](https://github.oz-coden.com/carp-docs-ja/) の改名前に公開していた本文 32 ページと API 51 ページの移転案内を配信します。以前のブックマークや拡張機能からも同じ項目を開けるよう、ブラウザではクエリとフラグメントを引き継ぎます。
+
+`node build.mjs` は [移転時のページ一覧](carp-redirects.mjs) から旧パスの HTML を再生成します。移転後の新規ページは追加不要です。公開後は [旧版からの Array.length リンク](https://github.oz-coden.com/carp-language-documents-for-japanese/api/core/Array.html#length) が該当項目に移ることを確認してください。
+
 ## 利用条件
 
 共通 UI を含め、このリポジトリの自作部分には再利用ライセンスを付与していません。第三者の著作物には各権利者の利用条件が適用されます。
