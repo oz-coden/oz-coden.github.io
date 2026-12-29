@@ -29,6 +29,10 @@ GitHub Pages で配信する資料とデモの入口です。プロジェクト�
 
 `node build.mjs` は [移転時のページ一覧](carp-redirects.mjs) から旧パスの HTML を再生成します。移転後の新規ページは追加不要です。公開後は [旧版からの Array.length リンク](https://github.oz-coden.com/carp-language-documents-for-japanese/api/core/Array.html#length) が該当項目に移ることを確認してください。
 
+## Metructure の移転
+
+ゲームの配信先は [Play](https://play.oz-coden.com/metructure/) です。旧パス `/Metructure/` は移転案内で、ゲーム本体は含みません。
+
 ## 利用条件
 
 共通 UI を含め、このリポジトリの自作部分には再利用ライセンスを付与していません。第三者の著作物には各権利者の利用条件が適用されます。
